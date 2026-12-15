@@ -1,4 +1,6 @@
-## Hi there 👋
+ <p align="center">                                                                                                                                                            
+      <img src="./banner.svg" alt="Profile banner" width="800" />                                                                                                                 
+    </p> 
 
 <!--
 **dominikpon/dominikpon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
